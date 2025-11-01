@@ -1,0 +1,14 @@
+{
+  "model_type": "fem_two_matrix",
+  "matrix_shape": [
+    1,
+    255
+  ],
+  "parameters": 65281,
+  "best_val_loss": 6.841909677701707e-11,
+  "final_train_loss": 6.762841931199535e-11,
+  "mse": 6.850022632454156e-11,
+  "mae": 4.596656253852416e-06,
+  "max_error": 0.00011052796617150307,
+  "relative_error": 0.0017095720395445824
+}

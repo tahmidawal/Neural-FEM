@@ -1,0 +1,10 @@
+{
+  "model_type": "fem_two_matrix",
+  "matrix_shape": [
+    3,
+    85
+  ],
+  "parameters": 7489,
+  "best_val_loss": 5.723234608012717e-06,
+  "final_train_loss": 5.663804971006287e-06,
+  "mse": 

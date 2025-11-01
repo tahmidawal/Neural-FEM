@@ -1,0 +1,11 @@
+If yopu take copute A-1 numerically and add a little bit of pertubation and initialize the weirght and see 
+if it can get such high accuracy 
+
+Train it onsinusoids and then test it on other functions to see if it is actually learning the methods 
+or is it actually learning the actual method. Input polynomial funciton,s piecewise polybomial functions and 
+
+Training techniques - Different parameter initializtion, and smaller learning learning rate or different leaning rate decay
+For CNNs poeiple try cosine decay 
+
+Perturb and run for different optimizations to see if we can get different optimizations
+
