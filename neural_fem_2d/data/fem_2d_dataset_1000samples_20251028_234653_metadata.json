@@ -1,0 +1,12 @@
+{
+  "n_samples": 1000,
+  "n_interior_dofs": 961,
+  "mesh_resolution": "32x32",
+  "k_range": "1-15",
+  "generation_time_seconds": 134.36685395240784,
+  "timestamp": "20251028_234653",
+  "F_min": -0.00184931196875281,
+  "F_max": 0.00184931196875281,
+  "alpha_min": -0.012943339797394971,
+  "alpha_max": 0.012923172962292307
+}

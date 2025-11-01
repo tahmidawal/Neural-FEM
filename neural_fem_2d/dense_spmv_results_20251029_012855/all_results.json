@@ -1,0 +1,15 @@
+{
+  "two_matrix_1x961": {
+    "model_type": "two_matrix",
+    "matrix_shape": [
+      1,
+      961
+    ],
+    "parameters": 924483,
+    "best_val_loss": 9.128740490891286e-16,
+    "best_relative_rmse": 6.105767056396871e-07,
+    "final_train_loss": 3.7304318213979414e-16,
+    "inference_time_ms": 0.4708743095397949,
+    "throughput_samples_per_sec": 21237.089808049663
+  }
+}
